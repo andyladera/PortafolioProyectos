@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Andy Calizaya | Desarrollador de software</title>
+<meta name="description" content="Portafolio de Andy Michael Calizaya Ladera, estudiante de Ingeniería de Sistemas en Tacna, Perú. Control de acceso biométrico y conversión de presentaciones a video.">
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="art.js"></script>
+<script defer src="main.js"></script>
+</head>
+<body id="inicio">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path d="M9 22v-4c-4 1-4-2-6-3m12 7v-3.7c0-1-.3-1.9-1-2.3 3.4-.4 7-1.7 7-7a5 5 0 0 0-1.5-3.7c.3-1 .4-2.1-.1-3.5 0 0-1.3-.4-4.1 1.4a13 13 0 0 0-6.6 0C5.9 1.4 4.6 1.8 4.6 1.8c-.5 1.4-.4 2.5-.1 3.5A5 5 0 0 0 3 9c0 5.3 3.6 6.6 7 7-.7.4-1 1.3-1 2.3"/></symbol>
+<symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M3 2h18q1 0 1 1v18q0 1-1 1H3q-1 0-1-1V3q0-1 1-1M5 9v10h3V9zm1.5-4a1.65 1.65 0 1 0 .01 0M10 9v10h3v-5.5c0-2.6 3.5-2.9 3.5 0V19h3v-6.3c0-4.7-4.8-4.8-6.5-2.5V9z" fill-rule="evenodd"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="brand" href="#inicio"><img src="assets/logo.svg" alt="">Andy<span>.dev</span></a>
+<nav id="links"><a href="#inicio">Inicio</a><a href="#proyectos">Proyectos</a><a href="#sobre-mi">Sobre mí</a><a href="#habilidades">Habilidades</a></nav>
+<a class="contact" href="#contacto"><svg><use href="#mail"/></svg>Contacto</a>
+<button id="menu" aria-label="Menú" aria-controls="links" aria-expanded="false">☰</button>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<canvas width="360" height="240" aria-label="Ilustración pixel art de un escritorio con vistas al atardecer en Tacna"></canvas>
+<div class="intro">
+<div class="hello">Hola, soy <span>👋</span></div>
+<h1>Andy Calizaya<span>.</span></h1>
+<div class="role">Desarrollador de software<i></i></div>
+<p>Estudio Ingeniería de Sistemas en la Universidad Privada de Tacna. Desarrollo aplicaciones web e integro APIs para resolver problemas de mi comunidad universitaria.</p>
+<div class="actions"><a class="btn" href="#proyectos">Ver proyectos <svg viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+<a class="social" href="https://github.com/andyladera" aria-label="GitHub"><svg><use href="#github"/></svg></a>
+<a class="social" href="https://www.linkedin.com/in/andy-michael-calizaya-ladera-aaa04b314/" aria-label="LinkedIn"><svg><use href="#linkedin"/></svg></a></div>
+</div>
+</section>
+<section id="proyectos">
+<h2><svg viewBox="0 0 24 24"><path d="M2 19V5q0-1 1-1h6l2 3h10q1 0 1 1v11q0 1-1 1H3q-1 0-1-1Z"/></svg>Proyectos destacados</h2>
+<div class="grid">
+<article>
+<div class="cover bio"><img src="assets/scan.svg" alt=""></div>
+<div class="info"><h3>SCAB-UPT</h3><p>Sistema de control de acceso biométrico para la Universidad Privada de Tacna.</p>
+<div class="tags"><span>C#</span><span>MySQL</span><span>APIs</span></div>
+<button data-project="scab">Ver proyecto <svg><use href="#arrow"/></svg></button></div>
+</article>
+<article>
+<div class="cover video"><img src="assets/video.svg" alt=""></div>
+<div class="info"><h3>Markdown2Video</h3><p>Aplicación web para convertir presentaciones Marp y documentos Markdown en videos MP4.</p>
+<div class="tags"><span>JavaScript</span><span>Marp</span><span>FFmpeg</span><span>AWS</span></div>
+<button data-project="marp">Ver proyecto <svg><use href="#arrow"/></svg></button></div>
+</article>
+</div>
+</section>
+<div class="grid lower">
+<section id="sobre-mi"><h2><b>&gt;_</b>Sobre mí</h2>
+<p>Soy Andy Michael Calizaya Ladera, de Tacna, Perú. Curso el VIII ciclo de Ingeniería de Sistemas en la Universidad Privada de Tacna.</p>
+<p>Me interesa cómo se conectan las distintas partes de una aplicación. En mis proyectos he trabajado desde la interfaz de un editor hasta las consultas a bases de datos y el despliegue en la nube.</p></section>
+<section id="habilidades"><h2><b>&lt;/&gt;</b>Habilidades</h2>
+<h3>Desarrollo web</h3><p>HTML5 · CSS3 · JavaScript · PHP</p>
+<h3>Programación y datos</h3><p>Java · C# · MySQL · Integración de APIs</p>
+<h3>Herramientas y nube</h3><p>Visual Studio · FFmpeg · AWS Elastic Beanstalk</p>
+</section></div>
+<section id="contacto"><h2>¿Hablamos?</h2><p>Escríbeme para conversar sobre un proyecto o una oportunidad de trabajo.</p>
+<a class="btn" href="mailto:ac2022074258@virtual.upt.pe"><svg><use href="#mail"/></svg>ac2022074258@virtual.upt.pe</a></section>
+</main>
+<footer class="wrap">Andy Calizaya · Tacna, Perú <a href="#inicio">Volver arriba ↑</a></footer>
+<dialog aria-labelledby="title"><form method="dialog"><button aria-label="Cerrar">×</button></form>
+<div id="scab"><h2>SCAB-UPT</h2><p>Para controlar el ingreso a la UPT, el sistema combina la identificación biométrica con la consulta de datos de la comunidad universitaria mediante APIs.</p>
+<h3>Arquitectura de tres capas</h3><p>La aplicación separa la interfaz, las reglas de acceso y las operaciones con la base de datos. El proyecto se desarrolló en C# con Visual Studio 2022 y usa MySQL para almacenar los datos.</p></div>
+<div id="marp"><h2>Markdown2Video</h2><p>El editor Marp integrado permite preparar diapositivas en Markdown desde el navegador. Marp CLI exporta la presentación y FFmpeg genera el video MP4.</p>
+<h3>Despliegue</h3><p>La plataforma usa HTML5, CSS3 y JavaScript. Se desplegó en AWS Elastic Beanstalk sobre Amazon Linux 2023 con archivos .ebextensions para automatizar la configuración.</p>
+<a class="btn" href="https://github.com/andyladera/Markdown2Video"><svg><use href="#github"/></svg>Ver en GitHub</a></div></dialog>
+</body></html>
